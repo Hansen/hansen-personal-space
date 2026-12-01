@@ -1,0 +1,16 @@
+.particle-wordmark { position: relative; display: inline-block; white-space: nowrap; }
+.particle-wordmark .wordmark-label { opacity: 1; transition: opacity 180ms ease; }
+.wordmark-particles { position: absolute; inset: -30px -16px; display: block; opacity: 0; transition: opacity 180ms ease; }
+.particle-wordmark:is(:hover, :focus-visible) .wordmark-label { opacity: .3; }
+.particle-wordmark:is(:hover, :focus-visible) .wordmark-particles { opacity: 1; }
+.wordmark-particles .particle-text { min-height: 0; }
+.particle-wordmark.wordmark-static .wordmark-label { opacity: 1; }
+.wordmark-static .wordmark-particles { display: none; }
+@media (max-width: 760px) {
+  header nav > a.particle-wordmark { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .particle-wordmark .wordmark-label,
+  .particle-wordmark:is(:hover, :focus-visible) .wordmark-label { opacity: 1; transition: none; }
+  .wordmark-particles { display: none; }
+}

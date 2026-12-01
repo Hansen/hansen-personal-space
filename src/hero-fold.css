@@ -1,0 +1,14 @@
+/* Keep existing hero typography; the legacy h1 span rules target the subtitle. */
+#home .hero-fold-title,
+#home .fold-text,
+#home .fold-text span,
+#home .hero-fold-static { font-size:inherit; font-weight:inherit; line-height:inherit; letter-spacing:inherit; margin:0; }
+#home .hero-fold-title { display:inline; }
+#home .fold-text { display:inline-block; }
+#home .fold-text-visual { display:inline; }
+#home .fold-text-word,
+#home .fold-text-segment,
+#home .fold-text-piece,
+#home .fold-text-slat { display:inline-block; }
+#home .fold-text-sr-only { position:absolute; width:1px; height:1px; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; }
+#home .hero-fold-static { display:inline; white-space:pre-wrap; }

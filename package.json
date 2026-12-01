@@ -1,0 +1,23 @@
+{
+  "name": "tw-spatial-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "python3 -m http.server 4173 --directory dist",
+    "check": "node --check dist/app.js && node --check dist/content.js && node --check dist/windows.js && node --check dist/immersive.js && node --check dist/portrait.js && node --check dist/portrait-tracer.js && node --check dist/portrait-environment.js && node --check dist/portrait-scan.js",
+    "build:tracer": "node scripts/build-pathtracer.mjs",
+    "build:particle-text": "node scripts/build-particle-text.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "three": "0.180.0",
+    "three-gpu-pathtracer": "0.0.24",
+    "three-mesh-bvh": "0.9.2"
+  },
+  "dependencies": {
+    "gsap": "^3.15.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
